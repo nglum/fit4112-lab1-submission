@@ -1,5 +1,9 @@
 # FIT4112 – Phiếu thực hành Lab 1
 
+**Họ tên:** Nguyễn Đức Lâm  
+**Mã sinh viên:** 1871020352  
+**Lớp:** CNTT 18-04
+
 **Tên bài:** Khai phá luật kết hợp từ giỏ hàng (Apriori)  
 **Hình thức:** Cá nhân; thực hành với 3 notebook theo thứ tự.
 
