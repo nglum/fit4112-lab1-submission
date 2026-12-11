@@ -1,8 +1,8 @@
 # FIT4112 – Lab 1: Báo cáo ngắn
 
-**Họ tên:** [Tự điền]  
-**Lớp:** [Tự điền]  
-**Mã sinh viên:** [Tự điền]  
+**Họ tên:** Nguyễn Đức Lâm  
+**Lớp:** CNTT 18-04  
+**Mã sinh viên:** 1871020352  
 **Dữ liệu:** `transactions_demo.csv` (dữ liệu giả lập)  
 **Link mã nguồn:** https://github.com/nglum/fit4112-lab1-submission
 
