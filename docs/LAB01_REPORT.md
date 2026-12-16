@@ -6,6 +6,8 @@
 **Dữ liệu:** `transactions_demo.csv` (dữ liệu giả lập)  
 **Link mã nguồn:** https://github.com/nglum/fit4112-lab1-submission
 
+**Xác nhận chạy:** Ba notebook đã được chạy lại theo thứ tự 01 → 02 → 03; các kết quả bên dưới khớp với output đã lưu trong notebook.
+
 ## 1. Làm sạch và tạo giỏ hàng
 
 - **Số dòng trước/sau làm sạch:** 152 / 149; loại 3 dòng: một hóa đơn hủy có số lượng âm, một dòng có đơn giá bằng 0 và một giao dịch ngoài United Kingdom.
